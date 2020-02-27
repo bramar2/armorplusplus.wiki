@@ -1,5 +1,8 @@
 # Welcome to ArmorPlusPlus wiki!
-This wiki explains all features in ArmorPlusPlus ([Plugin Download](spigotmc.org/resources/armorplusplus.74748/)) !
+This wiki explains all features in ArmorPlusPlus ( spigotmc.org/resources/armorplusplus.74748/ ) !
+a
+a
+a\na
 
 ## Armors:
 Below is a list of armors and the special features:
