@@ -2,7 +2,7 @@
 This wiki explains all features in ArmorPlusPlus ( spigotmc.org/resources/armorplusplus.74748/ ) !
 
 ## Armors:
-Below is a list of armors and the special features:`<br>`
+Below is a list of armors and the special features:
 Dirt armor - Special features: Regrowth (Repair itself 1 durability per 2.5 seconds)
 Crafting armor - Special features: Crafter (Opens a crafting table when sneaking)
 Glass armor - Special features: Invisibility (Provides invisibility)
