@@ -1,7 +1,7 @@
-# Welcome to ArmorPlusPlus wiki!
+*Welcome to ArmorPlusPlus wiki!*
 This wiki explains all features in ArmorPlusPlus ( spigotmc.org/resources/armorplusplus.74748/ ) !
 
-## Armors:
+*Armors:*
 Below is a list of armors and the special features:
 Dirt armor - Special features: Regrowth (Repair itself 1 durability per 2.5 seconds)
 Crafting armor - Special features: Crafter (Opens a crafting table when sneaking)
@@ -23,15 +23,15 @@ Sand armor - Special features: Falling (Falls faster in air and sinks faster in 
 Quartz armor - Special features: Powerful (Increases attack speed and strength)
 
 
-## Recipe of each armor
+*Recipe of each armor*
 Each armor's recipe is the same as normal armor recipe but with it's own block.
 Example: Dirt boots crafted the same as normal armor recipe but using **dirt**
 
 
-## Commands
+*Commands:*
 There are only 1 command at the moment.
 /armorplusplus: Opens a GUI that contains all block that provides armor. (If you click it, it will give you the armor)
 
-## Permissions
+*Permissions:*
 There are only 1 permission at the moment.
 armorplusplus.cheat: Do /armorplusplus
