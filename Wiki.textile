@@ -21,6 +21,8 @@ Sugar Cane armor - Special features: Speedy (Increases Speed)
 Sticky Piston armor - Special features: Puller (Pulls in nearby entities when sneaking)
 Sand armor - Special features: Falling (Falls faster in air and sinks faster in water when sneaking)
 Quartz armor - Special features: Powerful (Increases attack speed and strength)
+Obsidian armor - Special features: Immovable, Flame Resistant, Health Boost (+0.75 kb resistance, Fire protection IV, +20 Health) (All pieces must be
+worn for those to work)
 
 
 *Recipe of each armor*
