@@ -33,13 +33,10 @@ Example: Dirt boots crafted the same as normal armor recipe but using **dirt**
 *Commands:*
 /armorplusplus: Opens a GUI to perform 'gui' or 'check'
 /armorplusplus gui: Opens a GUI with all of the armors. Click one of 'em to get the armor.
-/armorplusplus check: Check the current plugin version to see if they're outdated/up-to-date. Modifying the plugin version to an invalid version will cause an error.
+/armorplusplus check: Check the current plugin version to see if they're outdated/up-to-date.
 
 *Permissions:*
 armorplusplus.cheat: Do /armorplusplus
 
 *Configuration:*
 - check-update: Automatically checks updates once the server reloaded/started.
-
-*Other notes:*
-- This plugin contains Jsoup to check updates which is why the plugin have over 445.6KB from 75KB (9/20/2020)
