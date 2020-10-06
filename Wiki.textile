@@ -23,7 +23,8 @@ Sand armor - Special features: Falling (Falls faster in air and sinks faster in 
 Quartz armor - Special features: Powerful (Increases attack speed and strength)
 Obsidian armor - Special features: Immovable, Flame Resistant, Health Boost (+0.75 kb resistance, Fire protection IV, +5 Health) (All pieces must be
 worn for those to work)
-Emerald Armor - Special features: Increases Luck, Looting, and Fortune (Approximately Luck, Looting, and Fortune 2)
+Emerald armor - Special features: Increases Luck, Looting, and Fortune (Approximately Luck, Looting, and Fortune 2)
+Piston armor - Special features: Pusher (Pushes nearby mobs in a 4 block radius with a 7 second cooldown)
 
 *Recipe of each armor*
 Each armor's recipe is the same as normal armor recipe but with it's own block.
