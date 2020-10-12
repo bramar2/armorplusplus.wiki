@@ -25,6 +25,11 @@ Obsidian armor - Special features: Immovable, Flame Resistant, Health Boost (+0.
 worn for those to work)
 Emerald armor - Special features: Increases Luck, Looting, and Fortune (Approximately Luck, Looting, and Fortune 2)
 Piston armor - Special features: Pusher (Pushes nearby mobs in a 4 block radius with a 7 second cooldown)
+Wet Sponge armor - Special features: Absorbent (Absorbs nearby liquids when sneaking with a 6 second cooldown)
+Magma armor - Special features: Flame Resistant (Provides Fire Protection IV) and Fiery (Ignites enemies after attacking/being attacked)
+Netherrack armor - Special features: Fiery (Ignites enemies after attacking/being attacked)
+
+Note: Every single abilities on every single armor requires every piece of their armor to enable their abilities.
 
 *Recipe of each armor*
 Each armor's recipe is the same as normal armor recipe but with it's own block.
@@ -41,3 +46,6 @@ armorplusplus.cheat: Do /armorplusplus
 
 *Configuration:*
 - check-update: Automatically checks updates once the server reloaded/started.
+
+*Other Information:*
+- Fiery armor only works on players. If fiery armor is equipped on any mob using commands or dispenser, it will not set enemies on fire.
