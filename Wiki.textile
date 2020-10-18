@@ -50,3 +50,4 @@ armorplusplus.cheat: Do /armorplusplus
 
 *Other Information:*
 - Fiery armor only works on players. If fiery armor is equipped on any mob using commands or dispenser, it will not set enemies on fire.
+- This plugin is unsupportive with the plugin MineTinker
