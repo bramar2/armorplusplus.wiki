@@ -28,6 +28,7 @@ Piston armor - Special features: Pusher (Pushes nearby mobs in a 4 block radius 
 Wet Sponge armor - Special features: Absorbent (Absorbs nearby liquids when sneaking with a 6 second cooldown)
 Magma armor - Special features: Flame Resistant (Provides Fire Protection IV) and Fiery (Ignites enemies after attacking/being attacked)
 Netherrack armor - Special features: Fiery (Ignites enemies after attacking/being attacked)
+Brick, Nether Brick, Red Nether Brick armor - Special features: Health Boost (Increases Max Health by 2 hearts)
 
 Note: Every single abilities on every single armor requires every piece of their armor to enable their abilities.
 
