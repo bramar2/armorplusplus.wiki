@@ -48,6 +48,11 @@ armorplusplus.cheat: Do /armorplusplus
 *Configuration:*
 - check-update: Automatically checks updates once the server reloaded/started.
 
+*Other Features:*
+- Update Checking: Checks updates everytime the server starts/reloads if check-update is true in the config. You can manually check using /armorplusplus check
+- bStats Support: Supports bStats and sends anonymous data to bstats.org. You can disable this by going to the bStats configuration at "/plugins/bStats/config.yml" and set enabled to false. It does take a while (like 10 minutes) to update.
+bStats page: "ArmorPlusPlus bStats page":https://bstats.org/plugin/bukkit/ArmorPlusPlus/9177
+
 *Other Information:*
 - Fiery armor only works on players. If fiery armor is equipped on any mob using commands or dispenser, it will not set enemies on fire.
 - This plugin is unsupportive with the plugin MineTinker
