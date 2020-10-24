@@ -29,6 +29,7 @@ Wet Sponge armor - Special features: Absorbent (Absorbs nearby liquids when snea
 Magma armor - Special features: Flame Resistant (Provides Fire Protection IV) and Fiery (Ignites enemies after attacking/being attacked)
 Netherrack armor - Special features: Fiery (Ignites enemies after attacking/being attacked)
 Brick, Nether Brick, Red Nether Brick armor - Special features: Health Boost (Increases Max Health by 2 hearts)
+End Stone armor - Special features: Ender (Teleports to the direction you're looking at)
 
 Note: Every single abilities on every single armor requires every piece of their armor to enable their abilities.
 
