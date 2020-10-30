@@ -30,6 +30,7 @@ Magma armor - Special features: Flame Resistant (Provides Fire Protection IV) an
 Netherrack armor - Special features: Fiery (Ignites enemies after attacking/being attacked)
 Brick, Nether Brick, Red Nether Brick armor - Special features: Health Boost (Increases Max Health by 2 hearts)
 End Stone armor - Special features: Ender (Teleports to the direction you're looking at)
+Ice armor - Special features: Frosty (Provides Frost Walking II)
 
 Note: Every single abilities on every single armor requires every piece of their armor to enable their abilities.
 
@@ -53,6 +54,7 @@ armorplusplus.cheat: Do /armorplusplus
 - Update Checking: Checks updates everytime the server starts/reloads if check-update is true in the config. You can manually check using /armorplusplus check
 - bStats Support: Supports bStats and sends anonymous data to bstats.org. You can disable this by going to the bStats configuration at "/plugins/bStats/config.yml" and set enabled to false. It does take a while (like 10 minutes) to update.
 bStats page: "ArmorPlusPlus bStats page":https://bstats.org/plugin/bukkit/ArmorPlusPlus/9177
+- The plugin now check for updates every 10 minutes.
 
 *Other Information:*
 - Fiery armor only works on players. If fiery armor is equipped on any mob using commands or dispenser, it will not set enemies on fire.
