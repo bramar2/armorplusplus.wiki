@@ -31,7 +31,7 @@ Netherrack armor - Special features: Fiery (Ignites enemies after attacking/bein
 Brick, Nether Brick, Red Nether Brick armor - Special features: Health Boost (Increases Max Health by 2 hearts)
 End Stone armor - Special features: Ender (Teleports to the direction you're looking at)
 Ice armor - Special features: Frosty (Provides Frost Walking II)
-(1.16+) Bone armor - Special features: Bonemealer (Applies bone meal to nearby blocks)
+[1.16 and above] Bone armor - Special features: Bonemealer (Applies bone meal to nearby blocks)
 
 Note: Every single abilities on every single armor requires every piece of their armor to enable their abilities.
 
