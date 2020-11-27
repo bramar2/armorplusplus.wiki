@@ -32,6 +32,7 @@ Brick, Nether Brick, Red Nether Brick armor - Special features: Health Boost (In
 End Stone armor - Special features: Ender (Teleports to the direction you're looking at)
 Ice armor - Special features: Frosty (Provides Frost Walking II)
 [1.16 and above] Bone armor - Special features: Bonemealer (Applies bone meal to nearby blocks)
+Soul sand armor - Special features: Slow motion (Gives you slowness 1)
 
 Note: Every single abilities on every single armor requires every piece of their armor to enable their abilities.
 
@@ -46,7 +47,9 @@ Example: Dirt boots crafted the same as normal armor recipe but using **dirt**
 /armorplusplus check: Check the current plugin version to see if they're outdated/up-to-date.
 
 *Permissions:*
-armorplusplus.cheat: Do /armorplusplus
+armorplusplus.*: Gives armorplusplus.cheat and armorplusplus.checkupdate
+armorplusplus.cheat: Get armors from /armorplusplus
+armorplusplus.checkupdate: Check for updates from /armorplusplus
 
 *Configuration:*
 - check-update: Automatically checks updates once the server reloaded/started.
@@ -60,3 +63,4 @@ bStats page: "ArmorPlusPlus bStats page":https://bstats.org/plugin/bukkit/ArmorP
 *Other Information:*
 - Fiery armor only works on players. If fiery armor is equipped on any mob using commands or dispenser, it will not set enemies on fire.
 - This plugin is unsupportive with the plugin MineTinker
+- ArmorPlusPlus's armor is not renameable. Doing so if allowed, will lose its ability.
