@@ -33,6 +33,7 @@ End Stone armor - Special features: Ender (Teleports to the direction you're loo
 Ice armor - Special features: Frosty (Provides Frost Walking II)
 [1.16 and above] Bone armor - Special features: Bonemealer (Applies bone meal to nearby blocks)
 Soul sand armor - Special features: Slow motion (Gives you slowness 1)
+Snow armor - Special features: Snowy (Spawns snow and snowballs)
 
 Note: Every single abilities on every single armor requires every piece of their armor to enable their abilities.
 
@@ -45,14 +46,23 @@ Example: Dirt boots crafted the same as normal armor recipe but using **dirt**
 /armorplusplus: Opens a GUI to perform 'gui' or 'check'
 /armorplusplus gui: Opens a GUI with all of the armors. Click one of 'em to get the armor.
 /armorplusplus check: Check the current plugin version to see if they're outdated/up-to-date.
+/armorplusplus reload: Reloads the configuration.
+/armorplusplus give <player> <armor_id>: Calls an event for the player to open the cheat GUI to get the armor so sometimes the player can see the GUI opening and closing for a tick.
+/armorplusplus resetconfig: Resets the configuration.
+/armorplusplus config (Unsupported Command): Edit the configuration in-game (will work and save). Only edit boolean/string values. Can cause errors to recipes. Do it at your own risk. This command will not have any updates apart from added configurations later on.
 
 *Permissions:*
 armorplusplus.*: Gives armorplusplus.cheat and armorplusplus.checkupdate
-armorplusplus.cheat: Get armors from /armorplusplus
-armorplusplus.checkupdate: Check for updates from /armorplusplus
+armorplusplus.cheat: Get armors from /armorplusplus gui and Give armors from /armorplusplus give
+armorplusplus.checkupdate: Check for updates from /armorplusplus check
+armorplusplus.reload: Reloads the configuration from /armorplusplus reload
+armorplusplus.config: Do /armorplusplus resetconfig and /armorplusplus config
 
 *Configuration:*
 - check-update: Automatically checks updates once the server reloaded/started.
+- disabled-armors: Add armor Is to the list to disable the armor recipe and ability. IDs can be found at /armorplusplus gui.
+Note: Can create glitchy items like obsidian helmet having Fire Prot 4 (supposed to have it when all sets are weared)
+- glowing-armor: Enables/disables the glowing effect on armors (through an enchantment provided by the plugin).
 
 *Other Features:*
 - Update Checking: Checks updates everytime the server starts/reloads if check-update is true in the config. You can manually check using /armorplusplus check
@@ -64,3 +74,5 @@ bStats page: "ArmorPlusPlus bStats page":https://bstats.org/plugin/bukkit/ArmorP
 - Fiery armor only works on players. If fiery armor is equipped on any mob using commands or dispenser, it will not set enemies on fire.
 - This plugin is unsupportive with the plugin MineTinker
 - ArmorPlusPlus's armor is not renameable. Doing so if allowed, will lose its ability.
+- If there's a missing config in config.yml, it will log a warning message about it.
+- Emerald armor doesn't work on Withers, Armor Stands, Chested Llamas, and Players(?)
