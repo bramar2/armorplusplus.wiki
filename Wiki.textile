@@ -1,5 +1,9 @@
 *Welcome to ArmorPlusPlus wiki!*
-This wiki explains all features in ArmorPlusPlus (spigotmc.org/resources/armorplusplus.74748/) !
+This wiki explains all features in ArmorPlusPlus (https://spigotmc.org/resources/armorplusplus.74748/) !
+
+*Items:*
+List:
+Witch Potion - Potion crafted with a water bottle surrounded by 8 glowstone. Gives regen, speed, absorption, and strength
 
 *Armors:*
 Below is a list of armors and the special features:
@@ -21,7 +25,7 @@ Sugar Cane armor - Special features: Speedy (Increases Speed)
 Sticky Piston armor - Special features: Puller (Pulls in nearby entities when sneaking)
 Sand armor - Special features: Falling (Falls faster in air and sinks faster in water when sneaking)
 Quartz armor - Special features: Powerful (Increases attack speed and strength)
-Obsidian armor - Special features: Immovable, Flame Resistant, Health Boost (+0.75 kb resistance, Fire protection IV, +5 Health) (All pieces must be
+Obsidian armor - Special features: Immovable, Flame Resistant, Health Boost (Netherite (doesnt need 1.16) kb resistance, Fire protection IV, +5 Health) (All pieces must be
 worn for those to work)
 Emerald armor - Special features: Increases Luck, Looting, and Fortune (Approximately Luck, Looting, and Fortune 2)
 Piston armor - Special features: Pusher (Pushes nearby mobs in a 4 block radius with a 7 second cooldown)
@@ -34,6 +38,7 @@ Ice armor - Special features: Frosty (Provides Frost Walking II)
 [1.16 and above] Bone armor - Special features: Bonemealer (Applies bone meal to nearby blocks)
 Soul sand armor - Special features: Slow motion (Gives you slowness 1)
 Snow armor - Special features: Snowy (Spawns snow and snowballs)
+Witch armor - Special features: Witch [Crafted like normally but using witch potions] (Your effects will last double as long)
 
 Note: Every single abilities on every single armor requires every piece of their armor to enable their abilities.
 
@@ -43,13 +48,14 @@ Example: Dirt boots crafted the same as normal armor recipe but using **dirt**
 
 
 *Commands:*
+[] is required, {} is optional
 /armorplusplus: Opens a GUI to perform 'gui' or 'check'
 /armorplusplus gui: Opens a GUI with all of the armors. Click one of 'em to get the armor.
-/armorplusplus check: Check the current plugin version to see if they're outdated/up-to-date.
+/armorplusplus check: Check the current plugin version to see if they're outdated/up-to-date. Also now gives specific info
 /armorplusplus reload: Reloads the configuration.
-/armorplusplus give <player> <armor_id>: Calls an event for the player to open the cheat GUI to get the armor so sometimes the player can see the GUI opening and closing for a tick.
+/armorplusplus give [player] [id]: Calls an event for the player to open the cheat GUI to get the armor/item so sometimes the player can see the GUI opening and closing for a tick.
 /armorplusplus resetconfig: Resets the configuration.
-/armorplusplus config (Unsupported Command): Edit the configuration in-game (will work and save). Only edit boolean/string values. Can cause errors to recipes. Do it at your own risk. This command will not have any updates apart from added configurations later on.
+/armorplusplus items: Opens a GUI with all of the items.
 
 *Permissions:*
 armorplusplus.*: Gives armorplusplus.cheat and armorplusplus.checkupdate
@@ -60,9 +66,10 @@ armorplusplus.config: Do /armorplusplus resetconfig and /armorplusplus config
 
 *Configuration:*
 - check-update: Automatically checks updates once the server reloaded/started.
-- disabled-armors: Add armor Is to the list to disable the armor recipe and ability. IDs can be found at /armorplusplus gui.
+- disabled-armors: Add armor id to the list to disable the armor recipe and ability. IDs can be found at /armorplusplus gui.
 Note: Can create glitchy items like obsidian helmet having Fire Prot 4 (supposed to have it when all sets are weared)
 - glowing-armor: Enables/disables the glowing effect on armors (through an enchantment provided by the plugin).
+- disabled-items: Add item id to disable it. (Existing items don't get removed)
 
 *Other Features:*
 - Update Checking: Checks updates everytime the server starts/reloads if check-update is true in the config. You can manually check using /armorplusplus check
